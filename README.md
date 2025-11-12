@@ -44,3 +44,4 @@ Use Postman or any REST client.
 - Configuring CORS for frontend requests.
 - Handling JSON file read/write errors.
 - Managing Render free-tier deployment delay.
+# movie-review-api
